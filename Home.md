@@ -15,5 +15,5 @@ Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkist
 - Käännetty useammalle kielelle, viestii luottamusta yli rajojen
 
 ## Tietosisältö
-Kuvaus
-|-Paikkakunta
+- Kuvaus
+-- Paikkakunta
