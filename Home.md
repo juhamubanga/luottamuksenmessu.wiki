@@ -1,4 +1,4 @@
-# luottamuksenmessu
+# Luottamuksen messu
 
 ## Tarkoitus
 Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkistä  paremmin kuin seurakuntien omilla verkkosivuilla on mahdollista. Luottamuksenmessu -verkkosivu löytyy hakukoneilla useammalla kielellä ja ohjaa etsijän paikkakuntakohtaisiin aika- ja paikkatietoihin. Verkkosivun suunnittelu ja toteutus heijastaa toiminnan arvoja: yksinkertaisuus, yhteisöllisyys, hiljaisuuden viljely.
