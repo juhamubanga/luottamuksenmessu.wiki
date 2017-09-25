@@ -4,11 +4,11 @@
 Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkistä paremmin kuin seurakuntien omilla verkkosivuilla on mahdollista. Luottamuksenmessu -verkkosivu löytyy hakukoneilla useammalla kielellä ja ohjaa etsijän paikkakuntakohtaisiin aika- ja paikkatietoihin. Verkkosivun suunnittelu ja toteutus heijastaa toiminnan arvoja: yksinkertaisuus, yhteisöllisyys, hiljaisuuden viljely.
 
 ## Ominaisuudet
-1 Käännetty useammalle kielelle, viestii luottamusta yli rajojen
-2 Responsiivinen toteutus, sama sisältö skaalautuu erikokoisille näytöille ja päätelaitteille
-3 Yksinkertainen ylläpitää, vain kalenteritieto muuttuvaa, muu sisältö jokseenkin vakio
-4 Visuaalisesti yksinkertainen, toteutus vähillä elementeillä, tyhjä tila ryhmittelykeinona
-5 Puhuttelee vierailijaa ja kutsuu mukaan tekemään
+1.  Käännetty useammalle kielelle, viestii luottamusta yli rajojen
+2. Responsiivinen toteutus, sama sisältö skaalautuu erikokoisille näytöille ja päätelaitteille
+3. Yksinkertainen ylläpitää, vain kalenteritieto muuttuvaa, muu sisältö jokseenkin vakio
+4. Visuaalisesti yksinkertainen, toteutus vähillä elementeillä, tyhjä tila ryhmittelykeinona
+5. Puhuttelee vierailijaa ja kutsuu mukaan tekemään
 
 ## Tietosisältö
 
