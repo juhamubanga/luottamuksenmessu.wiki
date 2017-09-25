@@ -1,7 +1,7 @@
 # Luottamuksen messu
 
 ## Tarkoitus
-Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkistä  paremmin kuin seurakuntien omilla verkkosivuilla on mahdollista. Luottamuksenmessu -verkkosivu löytyy hakukoneilla useammalla kielellä ja ohjaa etsijän paikkakuntakohtaisiin aika- ja paikkatietoihin. Verkkosivun suunnittelu ja toteutus heijastaa toiminnan arvoja: yksinkertaisuus, yhteisöllisyys, hiljaisuuden viljely.
+Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkistä paremmin kuin seurakuntien omilla verkkosivuilla on mahdollista. Luottamuksenmessu -verkkosivu löytyy hakukoneilla useammalla kielellä ja ohjaa etsijän paikkakuntakohtaisiin aika- ja paikkatietoihin. Verkkosivun suunnittelu ja toteutus heijastaa toiminnan arvoja: yksinkertaisuus, yhteisöllisyys, hiljaisuuden viljely.
 
 ## Ominaisuudet
 ### Yksinkertainen
@@ -16,7 +16,6 @@ Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkist
 
 ## Tietosisältö
 
-Luottamuksen messu & rukoushetki
 |-1 Kuvaus
 |-1 Kalenteri
      |-0..* Tapahtuma
@@ -33,3 +32,7 @@ Luottamuksen messu & rukoushetki
            |-1 Puhelin
 
 |-1 = yhden suhde yhteen, pakollinen |-0..1 = yhden suhde yhteen, ei pakollinen |-0..* =  yhden suhde moneen, ei pakollinen |-1..* yhden suhde moneen, pakollinen eli vähintään 1 oltava 
+
+## Avoimia kysymyksiä
+
+* Mitkä kaikki tapahtumat tulisi olla mukana tällä sivustolla? Taizé:n yhteisö toivoo, että sen nimellä ei luotaisi uutta yhteisöä, vaan sen innoittamana ekumenian hengessä ihmisen toimisivat omissa paikallisseurakunnissaan ja yhteisöissään. Siksi messun nimenä on Luottamuksen messu, eikä esim. Taizé-messu. Toistaseksi mukana ovat Helsingin ja Turun messut, sekä Helsingissä järjestettävät rukoushetket. Muut paikat voivat halutessaan liittyä mukaan toimittamalla paikan ja ajankohtien tiedot toistaseksi osoitteeseen juha.jattu@gmail.com.
