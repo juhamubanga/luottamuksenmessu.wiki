@@ -13,11 +13,12 @@ Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkist
 ## Tietosisältö
 
     |-1 Kuvaus
+    |-1 Kutsu mukaan tekemään
     |-1 Kalenteri
         |-0..* Tapahtuma
                |-1 Tyyppi (messu,rukoushetki)
                |-1 Ajankohta
-               |-1 Paikka (linkki)
+               |-1 Paikka (google maps -linkki)
     |-0..* Paikka
            |-0..1 Kuva
            |-1 Kuvaus
