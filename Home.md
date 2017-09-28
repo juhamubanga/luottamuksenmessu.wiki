@@ -14,6 +14,8 @@ Tiedottaa verkossa Taizé:n innoittamasta Luottamuksen messusta ja rukoushetkist
 
     |-1 Kuvaus
     |-1 Kutsu mukaan tekemään
+    |-1 Linkit
+        |-0..* Linkki
     |-1 Kalenteri
         |-0..* Tapahtuma
                |-1 Tyyppi (messu,rukoushetki)
